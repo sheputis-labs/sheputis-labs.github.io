@@ -5,7 +5,7 @@ The public web site of Sheputis Labs, served by GitHub Pages at https://sheputis
 | Page | Path |
 | --- | --- |
 | Home | `index.html` |
-| Chicago Neighborhoods | `chicago-neighborhoods/index.html` |
+| Chicago Neighborhood Finder | `chicago-neighborhoods/index.html` |
 | Privacy policy | `chicago-neighborhoods/privacy/index.html` |
 | Support | `chicago-neighborhoods/support/index.html` |
 
